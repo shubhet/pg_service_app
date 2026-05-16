@@ -1,0 +1,64 @@
+{
+  "info": {
+    "name": "PG Management APIs",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create PG",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/api/pg"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"pgName\": \"Comfort PG\",\n  \"location\": \"Pune\",\n  \"sharingType\": \"Double Sharing\",\n  \"price\": 7500,\n  \"ownerName\": \"Rahul\",\n  \"ownerEmail\": \"rahul@gmail.com\",\n  \"ownerPhone\": \"9876543210\",\n  \"description\": \"Near IT Park\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Get All PG",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/pg"
+        }
+      }
+    },
+    {
+      "name": "Filter PG",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/pg/filter?location=Pune"
+        }
+      }
+    },
+    {
+      "name": "Add Comment",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/api/pg/1/comments"
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userName\": \"Shubham\",\n  \"comment\": \"Good PG\"\n}"
+        }
+      }
+    }
+  ]
+}
